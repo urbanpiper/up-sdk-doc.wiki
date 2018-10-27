@@ -19,9 +19,9 @@ i.e.
         "items": [
             {
                 "id": 123,
-                "name": "dummy item",
+                "item_title": "dummy item",
                 "quantity": 4,
-                "price": 250 
+                "item_price": 250 
             }
         ],
         "total": 250
