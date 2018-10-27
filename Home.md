@@ -6,10 +6,12 @@ You should insert the following snippet of code it directly after the opening `b
 
 ```
 window.UPAsyncInit = ()=>{
-  UP_SDK.init({
-    apiKey:<api_key>,
-    …..
-  })
+       UP_SDK.init({
+           API_KEY: <apikey>,
+           USERNAME: <username>,
+           ENV:"staging",
+           LANG:"en"
+       })
 }
 
  
