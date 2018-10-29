@@ -14,17 +14,18 @@ However, this values can be overridden by passing the obj in `.makeBill`.
 NOTE: Any charges, total, taxes should not be calculated client side. Information will be available in the response of `c.makeBill`. Or the last generated bill can be accessed by calling `.getBill`  
 
 ### 2) Set delivery address:  
-[Read more about user addresses](https://github.com/urbanpiper/up-sdk-demo/wiki/Addresses)  
 If fulfillment mode is `delivery` you must provide a valid address:  
-You can call `c.setAddress(params)` where params can be:  
-For registered user, saved address should be passes i.e. address id:  
+You can call `c.setAddress(param)` where params can be:  
+[Read more about user addresses](https://github.com/urbanpiper/up-sdk-demo/wiki/Addresses)  
+
+For logged in user param is `{address_id}`:  
 ```
 {
      address_id:<address_id>
 }
 ```
 
-For guest user:
+For guest user the param is:  
 ```
 {
      address_1:<address line 1>,
@@ -48,6 +49,8 @@ Params:
     instructions: <instructions>
 }
 ```  
+**Important** : Phone is required in payload if it's a guest checkout.  
+
 On success, ideally `c.destroyCart` should be called.
 
 _NOTE: `c` is active checkout instance_
