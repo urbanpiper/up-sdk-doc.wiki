@@ -56,9 +56,9 @@ Response for all methods is:
 ```
 
 ### Available methods for modules:  
-1. [Authentication](https://github.com/urbanpiper/up-sdk/wiki/Authentication)  
-2. [Stores](https://github.com/urbanpiper/up-sdk/wiki/Stores)  
-3. [Checkout](https://github.com/urbanpiper/up-sdk/wiki/Checkout)  
-|------ [Catalogue](https://github.com/urbanpiper/up-sdk/wiki/Catalogue)  
-|------ [Cart](https://github.com/urbanpiper/up-sdk/wiki/Cart)  
-|------ [Order](https://github.com/urbanpiper/up-sdk/wiki/Order)  
+1. [Authentication](https://github.com/urbanpiper/up-sdk-demo/wiki/Authentication)  
+2. [Stores](https://github.com/urbanpiper/up-sdk-demo/wiki/Stores)  
+3. [Checkout](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)  
+|------ [Catalogue](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue)  
+|------ [Cart](https://github.com/urbanpiper/up-sdk-demo/wiki/Cart)  
+|------ [Order](https://github.com/urbanpiper/up-sdk-demo/wiki/Order)  
