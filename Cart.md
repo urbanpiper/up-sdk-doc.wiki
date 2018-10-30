@@ -9,8 +9,8 @@ To use cart methods, `checkoutSession` object is required. Can be created by `le
 `c.removeFromCart(id, qty)` - this takes `id` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
 
 ## Add compound item to cart:  
-**NOTE:** currrently SDK supports validation only for option groups. 
-It's recomended to handle the validation for n-level.  
+**NOTE:** currently SDK supports validation only for option groups. 
+It's recommended to handle the validation for n-level.  
 
 Items having options and nested options are called compound item.  
 Adding a compound item to cart involves 2 steps:  
@@ -18,7 +18,7 @@ Adding a compound item to cart involves 2 steps:
 ### 1. Create a compound item object.  
 * Create instance - `let ci = c.createCompoundItem(itemObj)`  
 * Add options to item  - `ci.addToOptions({id, group_id})`  
-* Remove options from item - `ci.removeFromOption({id, group_id})`  
+* Remove options from item - `ci.removeFromOptions({id, group_id})`  
 
 ### 2. Check validity.  
 `ci.isValid()` - This checks if the options satisfies the minimum selectables.  
