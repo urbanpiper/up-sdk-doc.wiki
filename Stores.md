@@ -19,4 +19,4 @@ This will return `success:false` in the following case:
 NOTE: `error_message` has to be configured in CRM.
 
 
-## [NEXT - Checkout session](https://github.com/urbanpiper/up-sdk/wiki/Checkout)
+## [NEXT - Checkout session](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)
