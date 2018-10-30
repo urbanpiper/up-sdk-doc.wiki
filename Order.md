@@ -1,6 +1,6 @@
 ## Place order
 Placing order involves two steps:  
-Note: You should have an active checkout session. [Read more about checkout session](https://github.com/urbanpiper/up-sdk/wiki/Checkout)
+Note: You should have an active checkout session. [Read more about checkout session](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)
 
 ### 1) Preprocess the order to create a bill.
 `c.makeBill()` - This creates a bill object.
