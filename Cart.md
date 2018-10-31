@@ -10,7 +10,7 @@ To use cart methods, `checkoutSession` object is required. Can be created by `le
 
 ## Add compound item to cart:  
 **NOTE:** currently SDK supports validation only for option groups. 
-It's recommended to handle the validation for n-level.  
+It's recommended to handle the validation explicitly for n-level.  
 
 Items having options and nested options are called compound item.  
 Adding a compound item to cart involves 2 steps:  
