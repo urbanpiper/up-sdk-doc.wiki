@@ -4,6 +4,19 @@ _NOTE_: This will throw an error if the user is not logged in.
 ### User information  
 
 `getUserInfo` - return user informations.  
+```
+{
+  "addresses": [],
+  "balance": 0,
+  "email": "",
+  "name": "Mukesh Biswas",
+  "phone": "+919833010430",
+  "points": 0,
+  "signup_date": 1542102597000,
+  "total_order_value": 0
+}
+```
+Here, `balance` is the amount that the user has in their wallet.  
 
 `setUserInfo(params)` - this will update the user information.  The following information can be updated:  
 1) Name
