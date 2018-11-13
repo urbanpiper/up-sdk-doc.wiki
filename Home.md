@@ -7,6 +7,7 @@ You should insert the following snippet of code it directly after the opening `b
 ```
 window.UPAsyncInit = ()=>{
        UP_SDK.init({
+           BIZ_ID: <biz id>,
            API_KEY: <apikey>,
            USERNAME: <username>,
            ENV:"staging",
@@ -33,6 +34,7 @@ window.UPAsyncInit = ()=>{
 Reqiured params:  
 ```
 {
+  "BIZ_ID":  "23425345"
   "API_KEY": "bb30b3e53176f7b249bf0b16652a5afd0dc5f9de",
   "USERNAME": "biz_tst_vjUSsDcewHRIZCFjCARVZn",
   "ENV": <staging|production>,
