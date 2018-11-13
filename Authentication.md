@@ -41,6 +41,16 @@ Required params:
   pin:"12345"
 }
 ```
+
+### .resendOtp(params)  
+> To re-send the otp for verification to the registered mobile no.  
+
+Required params:  
+```
+{
+  phone:"+919833010430"
+}
+```
 ### .forgotPassword(params)  
 > Generate token that will be used to reset password. 
 
