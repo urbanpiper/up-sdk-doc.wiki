@@ -21,7 +21,7 @@ Sample response:
   }
 }
 ```
-Here, `balance` is the amount that the user has in their wallet.  
+Here, `balance` is the amount that the user has in their **Wallet**.  
 
 `setUserInfo(params)` - this will update the user information.  The following information can be updated:  
 1) Name
