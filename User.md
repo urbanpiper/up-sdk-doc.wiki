@@ -4,16 +4,21 @@ _NOTE_: This will throw an error if the user is not logged in.
 ### User information  
 
 `getUserInfo` - return user informations.  
+
+Sample response:  
 ```
 {
-  "addresses": [],
-  "balance": 0,
-  "email": "",
-  "name": "Mukesh Biswas",
-  "phone": "+919833010430",
-  "points": 0,
-  "signup_date": 1542102597000,
-  "total_order_value": 0
+  success: true,
+  data: {
+     "addresses": [],
+     "balance": 0,
+     "email": "",
+     "name": "Mukesh Biswas",
+     "phone": "+919833010430",
+     "points": 0,
+     "signup_date": 1542102597000,
+     "total_order_value": 0
+  }
 }
 ```
 Here, `balance` is the amount that the user has in their wallet.  
