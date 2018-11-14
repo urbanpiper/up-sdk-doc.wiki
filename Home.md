@@ -46,7 +46,7 @@ All functions are promised based. Can be used as:
 or  
 `UP_SDK.login(params).then((resp)=>{}).catch((err)=>{})`
 
-You can change the language later on. - [Language](https://github.com/urbanpiper/up-sdk-demo/wiki/Lang)
+You can change the language later on. - [Language](https://github.com/urbanpiper/up-sdk-demo/wiki/Language)
 # Response structure  
 Response for all methods is:    
 ```
