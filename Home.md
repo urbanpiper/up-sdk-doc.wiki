@@ -61,6 +61,7 @@ Response for all methods is:
 ### Available methods for modules:  
 1. [Authentication](https://github.com/urbanpiper/up-sdk-demo/wiki/Authentication)  
 2. [User](https://github.com/urbanpiper/up-sdk-demo/wiki/User)  
+2. [Gallery](https://github.com/urbanpiper/up-sdk-demo/wiki/Gallery)    
 3. [Stores](https://github.com/urbanpiper/up-sdk-demo/wiki/Stores)  
 4. [Checkout](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)  
 |------ [Catalogue](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue)  
