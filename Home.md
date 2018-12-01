@@ -1,8 +1,26 @@
 # Javascript SDK for UP
 
 ## Basic Setup  
-The UP SDK for JavaScript doesn't have any standalone files that need to be downloaded or installed, instead, you simply need to include a short piece of regular JavaScript in your HTML that will asynchronously load the SDK into your pages. The async load means that it does not block loading other elements of your page.
-You should insert the following snippet of code it directly after the opening `body` tag on each page you want to load it.
+The UP SDK for JavaScript doesn't have any standalone files that need to be downloaded or installed, instead, you simply need to include a short piece of regular JavaScript in your HTML.
+
+```
+<script src="https://test-sdk.urbanpiper.com"></script>
+<script>
+UP_SDK.init({
+     "BIZ_ID": 73090796,
+     "API_KEY": "e0cae0a32f33313f984da864cdee5db520bb144f",
+     "USERNAME": "biz_adm_clients_iQUgwWoZeyTK",
+     "ENV": "staging",
+     "LANG":"jp"
+});
+</script>
+<script>
+.... call methods
+</script>
+```
+
+### Non-blocking way:  
+This will asynchronously load the SDK into your pages. The async load means that it does not block loading other elements of your page. You should insert the following snippet of code it directly after the opening `body` tag on each page you want to load it.
 
 ```
 window.UPAsyncInit = ()=>{
