@@ -1,5 +1,5 @@
 ## Banner, Popup and Background Images  
-`getImages(type)` - It'll return all images if type is not passed.  
+`getImages(type)` - It'll return all types of images if type is not passed.  
 It's recommended not to use any client side filtering. Always call methods for filtered images. e.g. `getImages('web_banner')`.
 
 Available types:
