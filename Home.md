@@ -43,6 +43,19 @@ window.UPAsyncInit = ()=>{
         ref.parentNode.insertBefore(js, ref);
 }(document));
 ```
+## NPM:  
+Run `npm install upsdk`  
+```
+const UP_SDK = require('upsdk');
+UP_SDK.init({
+     "BIZ_ID": 76720224,
+     "API_KEY": "aed73f0aee77471d360b69b1fc4346c37d0d3ca4",
+     "USERNAME": "biz_adm_clients_IcEVXvDMlSAC",
+     "ENV": "staging",
+     "LANG":"jp"
+})
+export default UP_SDK;
+```
 
 # Init  
 > Initialize and setup the SDK. All other SDK methods must be called after this one.  
