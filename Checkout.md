@@ -5,10 +5,12 @@ Create a checkout session:
 Params (opptional):  
 ```
 {
-  fullfilmentmode:<delivery|pickup>
+  fullfilmentmode:<delivery|pickup>,
+  cart:<cartObj>
 }
 ```
-_NOTE: Default fullfilment mode is `delivery`._  
+NOTE: `cartObj` - (`c.getCart().data`) can be stored in localStorage to re-initiate the old checkout session.  
+
 You can update the value anytime by calling `c.update(params)`  
 
 ## Set a store in your checkout session:  
