@@ -1,6 +1,7 @@
 
 ### Table of contents:
 - [Setup](https://github.com/urbanpiper/up-sdk-demo/wiki)  
+- [Biz Info](https://github.com/urbanpiper/up-sdk-demo/wiki/Biz)    
 - [Authentication](https://github.com/urbanpiper/up-sdk-demo/wiki/Authentication)
      - [Phone authentication](https://github.com/urbanpiper/up-sdk-demo/wiki/Authentication#phone-authentication)
      - [Social authentication](https://github.com/urbanpiper/up-sdk-demo/wiki/Authentication#social-authentication)
