@@ -16,7 +16,7 @@ NOTE: Any charges, total, taxes should not be calculated client side. Informatio
 ### 2) Set delivery address:  
 If fulfillment mode is `delivery` you must provide a valid address:  
 You can call `c.setAddress(param)` where params can be:  
-[Read more about user addresses](https://github.com/urbanpiper/up-sdk-demo/wiki/Addresses)  
+[Read more about user addresses](https://github.com/urbanpiper/up-sdk-demo/wiki/User)  
 
 For logged in user param is `{address_id}`:  
 ```
