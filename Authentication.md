@@ -16,8 +16,6 @@ Params:
 ### .logout()  
 > Log out user. It will remove auth related information from localStorage.  
 
-### .loginStatus()  
-> This method is to check whether any auth info is present in the localStorage. the `success:true` doesn't garuntee the validity of the authHeader that is present in the response (If the user is logged in)
 
 ### .createUser(params)  
 > Create new user.  
