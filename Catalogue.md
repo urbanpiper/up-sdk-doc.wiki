@@ -18,6 +18,6 @@ _NOTE: The response can be in-memory cached._
 `c.getItemDetails({item_id})` - will return items detail of the item having id `item_id`.  
 
 ## Search items  
-`c.searchItems({keyword})` - if store is set, the it will search items in the the store.  
+`c.searchItems({keyword})` - if store is set, it will search items in the the store.  
 
 ## [NEXT - Cart related methods](https://github.com/urbanpiper/up-sdk-demo/wiki/Cart)
