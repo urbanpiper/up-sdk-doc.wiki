@@ -1,7 +1,7 @@
 ## List of methods:  
 _NOTE_: This will throw an error if the user is not logged in.  
 
-### User information  
+### Get user information  
 
 `getUserInfo` - return user informations.  
 
@@ -22,6 +22,8 @@ Sample response:
 }
 ```
 Here, `balance` is the amount that the user has in their **Wallet**.  
+
+### Update user information  
 
 `setUserInfo(params)` - this will update the user information.  The following information can be updated:  
 1) Name
