@@ -169,6 +169,6 @@ Initiate the login again by calling `.init()`
 If `success:true`, login is successful, you can also make subsequent API calls until you are calling `.logout()`.  
 
 # Reusing auth session    
-UPSDK doesn't have any persistent storage. `UP_SDK.authManager` provides methods to set, delete auth to the existing session.  
+`UP_SDK.authManager` provides methods to set, delete auth to the existing session.  
 After successful login, store the auth token, to re-use it later, simply call `UP_SDK.authManager.setAuth(<auth_token>)`  
 To delete auth token from the current session, call `UP_SDK.authManager.deleteAuth()`. Ideally, on logout this should be called. 
