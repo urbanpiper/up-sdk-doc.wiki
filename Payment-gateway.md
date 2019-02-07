@@ -30,4 +30,4 @@ Example:
 	}
 }
 ```
-*Note:* You must have to configure payment gateway in Quint (urbanpiper configuration platform).
+**Note:** You must have to configure payment gateway in Quint (urbanpiper configuration platform).
