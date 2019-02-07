@@ -12,3 +12,4 @@
      - [Catalogue](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue)
      - [Cart](https://github.com/urbanpiper/up-sdk-demo/wiki/Cart)
      - [Order](https://github.com/urbanpiper/up-sdk-demo/wiki/Order)
+- [Payment gateway](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway)
