@@ -44,13 +44,15 @@ Params:
 ```
 {
     phone: <phone no>,
-    payment_option: <cash | wallet>,
+    payment_option: <cash | wallet | payment_gateway>,
     delivery_datetime: <timestamp>,
     instructions: <instructions>
 }
 ```  
-**Important** : Phone is required in payload if it's a guest checkout.  
+**Important** :  
+Phone is required in payload if it's a guest checkout.  
+How to use [Payment gateway](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway).
 
 On success, ideally `c.destroyCart` should be called.
 
-_NOTE: `c` is active checkout instance_
+_NOTE: `c` is an active checkout instance_
