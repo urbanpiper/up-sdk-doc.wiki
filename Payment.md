@@ -11,14 +11,17 @@ To invoke Razorpay, just call `.placeOrder(param)` with `{payment_option:"paymen
     instructions: ""
 }
 ```
-This method calls Raaorpay's web-sdk. If you want to override Razorpay's default config, pass option object while initializing SDK init.  
+This method calls Raaorpay's web-sdk internally. If you want to override Razorpay's default config, call UP_SDK.setRZRCnfig(param) and  pass option object.  
+Example:  
 ```
-UP_SDK.init({
-    "BIZ_ID": 64865367,
-    "API_KEY": "56685094e7a914c72418440a80e7446b4de0bdc0",
-    "USERNAME": "biz_adm_clients_HiwVNsxkuRxE",
-    "ENV": "staging",
-    "LANG":"jp",
-    "RZR_CONFIG": <razorpay_config>
-});
+{
+	"currency": "INR",
+	"name": "PIPERCAFE",
+	"description": "Order payment",
+	"image": "https://thepipercafe.com/images/logo.png?v=1.0",
+	"theme": {
+		"color": "#000"
+	}
+}
 ```
+### Note: You must have to confugre payment gateway in Quint (urbanpiper configuration platform).
