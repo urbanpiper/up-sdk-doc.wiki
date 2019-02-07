@@ -1,8 +1,12 @@
-## Razorpay integration:  
-To use _razorpay_ just drop the _razorpay_ script  
-`<script src="https://checkout.razorpay.com/v1/checkout.js"></script>` in your html.
+## Razorpay / Stripe integration:  
+Just drop the PG Library in your html. 
+### Razorpay:
+`<script src="https://checkout.razorpay.com/v1/checkout.js"></script>` 
 
-To invoke Razorpay, just call `.placeOrder(param)` with `{payment_option:"payment_gateway"}` in param.  
+### Stripe:  
+<script src="https://js.stripe.com/v2/"></script>   
+
+To invoke PG, just call `.placeOrder(param)` with `{payment_option:"payment_gateway"}` in param.  
 `param` is:  
 ```
 {
@@ -12,7 +16,8 @@ To invoke Razorpay, just call `.placeOrder(param)` with `{payment_option:"paymen
     instructions: ""
 }
 ```
-This method calls Raaorpay's web-sdk internally. If you want to override Razorpay's default config, call `UP_SDK.setRazorPayConfig(options)` and  pass option object.  
+This method calls PG's web-sdk (Not supported in React Native platform) internally.   
+If you want to override Razorpay's default config, call `UP_SDK.setPGConfig(<razorpay|stripe>, {options})` and pass option object.  
 Example:  
 ```
 {
