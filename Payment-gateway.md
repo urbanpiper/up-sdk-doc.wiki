@@ -4,7 +4,7 @@ Just drop the PG Library in your html.
 `<script src="https://checkout.razorpay.com/v1/checkout.js"></script>` 
 
 ### Stripe:  
-<script src="https://js.stripe.com/v2/"></script>   
+`<script src="https://js.stripe.com/v2/"></script>`    
 
 To invoke PG, just call `.placeOrder(param)` with `{payment_option:"payment_gateway"}` in param.  
 `param` is:  
