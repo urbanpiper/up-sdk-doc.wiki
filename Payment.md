@@ -11,4 +11,14 @@ To invoke Razorpay, just call `.placeOrder(param)` with `{payment_option:"paymen
     instructions: ""
 }
 ```
-
+This method calls Raaorpay's web-sdk. If you want to override Razorpay's default config, pass option object while initializing SDK init.  
+```
+UP_SDK.init({
+    "BIZ_ID": 64865367,
+    "API_KEY": "56685094e7a914c72418440a80e7446b4de0bdc0",
+    "USERNAME": "biz_adm_clients_HiwVNsxkuRxE",
+    "ENV": "staging",
+    "LANG":"jp",
+    "RZR_CONFIG": <razorpay_config>
+});
+```
