@@ -1,7 +1,7 @@
 # Javascript SDK for UP
 
 ## Basic Setup  
-The UP SDK for JavaScript doesn't have any standalone files that need to be downloaded or installed, instead, you simply need to include a short piece of regular JavaScript in your HTML.
+The UP SDK for JavaScript doesn't have any standalone files that need to be downloaded or installed. Instead, you simply need to include a short piece of regular JavaScript in your HTML.
 
 ```
 <script src="https://test-sdk.urbanpiper.com"></script>
@@ -20,7 +20,7 @@ UP_SDK.init({
 ```
 
 ### Non-blocking way:  
-This will asynchronously load the SDK into your pages. The async load means that it does not block loading other elements of your page. You should insert the following snippet of code it directly after the opening `body` tag on each page you want to load it.
+This will asynchronously load the SDK into your pages. The async load means that it does not block loading other elements of your page. You should insert the following snippet of code directly after the opening `body` tag on each page you want to load the SDK.
 
 ```
 window.UPAsyncInit = ()=>{
@@ -59,10 +59,10 @@ export default UP_SDK;
 
 # Init  
 > Initialize and setup the SDK. All other SDK methods must be called after this one.  
-> `init` is a *synchronus* call and it returns certain persistent information that might be required later.  
-> Any sdk method should be called after init call.
+> `init` is a *synchronous* call and it returns certain persistent information that might be required later.  
+> Any SDK method should be called after init call.
   
-Reqiured params:  
+Required params:  
 ```
 {
   "BIZ_ID":  "23425345"
@@ -72,7 +72,7 @@ Reqiured params:
   "LANG": "en"
 }
 ```  
-All functions are promised based. Can be used as:  
+All functions are promise based. Can be used as:  
 `let resp = await UP_SDK.login(params)`  
 or  
 `UP_SDK.login(params).then((resp)=>{}).catch((err)=>{})`
