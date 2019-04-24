@@ -1,3 +1,6 @@
+## Basic Checkout flow:
+![](https://github.com/urbanpiper/up-sdk-demo/blob/master/checkout.png?raw=true)
+
 ## Start with a checkout session  
 
 Create a checkout session:
