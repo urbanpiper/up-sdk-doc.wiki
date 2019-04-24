@@ -14,14 +14,12 @@ Params:
   password:"123456"
 }
 ```  
-### .logout()  
-> Log out user. It will remove auth related information from localStorage.  
 
 
 ### .createUser(params)  
 > Create new user.  
 
-Params (Phone and password is required):  
+Params (Phone and password are required):  
 ```
 {
   phone:"+919833010430",
