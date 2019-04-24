@@ -72,12 +72,8 @@ Required params:
   "LANG": "en"
 }
 ```  
-All functions are promise based. Can be used as:  
-`let resp = await UP_SDK.login(params)`  
-or  
-`UP_SDK.login(params).then((resp)=>{}).catch((err)=>{})`
-
 You can change the language later on. - [Language](https://github.com/urbanpiper/up-sdk-demo/wiki/Language)
+
 # Response structure  
 Response for all methods is:    
 ```
