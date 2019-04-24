@@ -19,7 +19,7 @@ UP_SDK.init({
 </script>
 ```
 
-### Non-blocking way:  
+### Async way:  
 This will asynchronously load the SDK into your pages. The async load means that it does not block loading other elements of your page. You should insert the following snippet of code directly after the opening `body` tag on each page you want to load the SDK.
 
 ```
