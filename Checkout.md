@@ -18,7 +18,7 @@ You can update the value anytime by calling `c.update(params)`
 `.setStore(storeObj)` - Read more about [Stores](https://github.com/urbanpiper/up-sdk-demo/wiki/Stores/)  
 `.getSelectedStore()` - will return selected store.  
 
-Complete checkout process is described in 3 pages:  
+Complete checkout flow is described in 3 section:  
 * [Catalogue](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue)  
 * [Cart](https://github.com/urbanpiper/up-sdk-demo/wiki/Cart)  
 * [Order process](https://github.com/urbanpiper/up-sdk-demo/wiki/Order)  
