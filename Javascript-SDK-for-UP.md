@@ -1,4 +1,3 @@
-# Javascript SDK for UP
 
 ## Basic Setup  
 The UP SDK for JavaScript doesn't have any standalone files that need to be downloaded or installed. Instead, you simply need to include a short piece of regular JavaScript in your HTML.
