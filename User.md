@@ -42,3 +42,6 @@ Required params:
    gender: <String>,
 }
 ```
+
+### Get order history of a user  
+`.getOrderHistory`  
