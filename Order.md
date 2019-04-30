@@ -2,6 +2,15 @@
 Placing order involves two steps:  
 Note: You should have an active checkout session. [Read more about checkout session](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)
 
+### Add/Remove coupon to order.   
+* To add coupon, call `c.addCoupon({coupon:<coupon code>, phone:<phone no>})`  
+> Phone is required, if user is not loggedin.  
+
+* To remove the coupon from your order, call `c.removeCoupon()`  
+
+**Note:** After adding/removing coupon you have to call `makeBill()`
+
+
 ### 1) Preprocess the order to create a bill.
 `c.makeBill()` - This creates a bill object.
 
