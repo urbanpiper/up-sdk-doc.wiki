@@ -6,7 +6,7 @@ Types:
 ***
 
 ### Integrated gateways  
-If the biz is configured with Razorpay or Stripe PG, sdk will handle the payment flow internally. However, the payment gateway SDK needs to be initialized separately. Following script needs to be added in the HTML.  
+If the business is configured with Razorpay or Stripe PG, sdk will handle the payment flow internally. However, the payment gateway SDK needs to be initialized separately. Following script needs to be added in the HTML.  
 
 **1. Razorpay**:   
 `<script src="https://checkout.razorpay.com/v1/checkout.js" async></script>`  
