@@ -6,4 +6,7 @@ This returns a promise.
 
 
 ## Related methods:  
-1) Set language for subsequent calls - `.setLang({lang:<language>})`  
+```
+.setLang({lang:<language>})
+```  
+This sets language for subsequent calls.
