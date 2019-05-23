@@ -4,8 +4,11 @@ _NOTE_: This will throw an error if the user is not logged in.
 | Methods  | Params | Description |
 | ------------- | ------------- | -----------|
 | `getUserInfo`  | --  | Return user information |
-| `setUserInfo`  | `name`, `email`, `birthday`, `anniversary`, `gender`  | Update user information |
+| `setUserInfo`  | `name*`, `email*`, `birthday`, `anniversary`, `gender`  | Update user information |
 | `getOrderHistory`  | --  | Get order history of a user |
+| `saveUserAddress`  | `tag*`, `sub_locality*`, `lat*` , `lng*`, `address_1*`, `address_2`, `pin`  | Save address of a user |  
+
+* -  required param
 
 
 ### Get user information  
