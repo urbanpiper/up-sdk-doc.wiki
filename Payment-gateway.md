@@ -1,7 +1,7 @@
 ## Payment gateway  (Web only)
 SDK can process payment in 2 different ways:    
 1. [Integrated gateways](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway#integrated-gateways) ([Razorpay](https://razorpay.com) and [Stripe](https://stripe.com))  
-2. [Redirection based payment gateways]()  
+2. [Redirection based payment gateways](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway#redirection-based-payment-gateways)  
 
 ### Integrated gateways  
 If the biz is configured with Razorpay or Stripe PG, sdk will handle the payment flow internally. However, the payment gateway SDK needs to be initialized separately. Following script needs to be in the HTML.  
