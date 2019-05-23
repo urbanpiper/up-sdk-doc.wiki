@@ -1,6 +1,10 @@
 ## Banner, Popup and Background Images  
-`getImages(type)` - It'll return all types of images if type is not passed.  
-It's recommended not to use any client side filtering. Always call methods for filtered images. e.g. `getImages('web_banner')`.
+```
+.getImages(type)
+``` 
+It'll return a promise and resolves with images data. (Return all types if the type is not passed).  
+It's recommended not to use any client-side filtering. Always call methods for filtered images.  
+e.g. `getImages('web_banner')`.
 
 Available types:
 1. `web_banner` -> Images tagged for banners in the website.
