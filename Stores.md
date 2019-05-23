@@ -1,5 +1,3 @@
-## Stores
-
 ### Available methods:  
 | Methods  | Param  | Description |
 | ------------- |  -------------  | -----------|
