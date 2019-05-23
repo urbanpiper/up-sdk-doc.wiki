@@ -1,7 +1,7 @@
 Make sure, there is an active checkout session. [Read more](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout/)
 
 ```
-let c = UP_SDK.checkoutSession(params)
+const c = UP_SDK.checkoutSession(params)
 ```  
 
 **Note:**  
