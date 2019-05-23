@@ -16,7 +16,8 @@ If the biz is configured with Razorpay or Stripe PG, sdk will handle the payment
  
 To place order with a payment gateway, call `.placeOrder` with `{payment_option: "payment_gateway"}` 
 [Read More](https://github.com/urbanpiper/up-sdk-demo/wiki/Order#3-place-order)  
-</br>
+<br/><br/><br/><br/>
+
 ### Redirection based payment gateways  
 Steps involved: 
 1) Place a provisional order - Replace `placeOrder` with `placeProvisionalOrder` [Read more](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)    
