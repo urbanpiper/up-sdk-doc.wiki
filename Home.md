@@ -84,7 +84,7 @@ Response for all methods is:
 }
 ```
 
-### Available methods for modules:  
+### This doc covers the following topics:     
 1. [Authentication](https://github.com/urbanpiper/up-sdk-demo/wiki/Authentication)  
 2. [User](https://github.com/urbanpiper/up-sdk-demo/wiki/User)  
 2. [Gallery](https://github.com/urbanpiper/up-sdk-demo/wiki/Gallery)    
