@@ -1,6 +1,6 @@
 To use cart methods, `checkoutSession` is required. 
 ```
-let c = UP_SDK.checkoutSession(params)
+const c = UP_SDK.checkoutSession(params)
 ```
 [Read more about checkout session](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)
 
