@@ -3,6 +3,8 @@
 2) [Social Authentication](#social-authentication)  
 3) [Reusing Auth Session](#reusing-auth-session)  
 
+**Note**: All methods are promised based.
+
 # Phone Authentication    
 ### .login(params)  
 > Log in user with phone number and password.  
