@@ -13,4 +13,4 @@
      - [Cart](https://github.com/urbanpiper/up-sdk-demo/wiki/Cart)
      - [Order](https://github.com/urbanpiper/up-sdk-demo/wiki/Order)
 - [Payment gateway - web only](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway)  
-- [Flows - Ordering](https://github.com/urbanpiper/up-sdk-demo/wiki/Ordering-flow)
+- [Flow - Ordering](https://github.com/urbanpiper/up-sdk-demo/wiki/Ordering-flow)
