@@ -19,17 +19,17 @@ let c = UP_SDK.checkoutSession(params)
 ```
 c.addToCart(itemObj, qty)
 ``` 
-this takes `itemObj` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
+This takes `itemObj` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
 `itemObj` has to be a valid item obj.  
 
 ## Remove item from cart:  
 ```
 c.removeFromCart(id, qty)
 ``` 
-this takes `id` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
+This takes `id` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
 
 ## Add compound item to the cart:  
-**NOTE:** currently SDK supports validation only for option groups. 
+**NOTE:** Currently SDK supports validation only for option groups. 
 It's recommended to handle the validation explicitly for n-level.  
 
 Items having options and nested options are called compound item.  
@@ -52,7 +52,7 @@ Adding a compound item to cart involves 2 steps:
 ```
 c.getCart()
 ``` 
-this will return cart object with related informations.  
+This will return cart object with related informations.  
 
 i.e.
 ```
