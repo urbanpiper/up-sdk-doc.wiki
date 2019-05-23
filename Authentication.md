@@ -1,7 +1,7 @@
 ## Types of authentication:    
 1) [Phone Authentication](#phone-authentication)
 2) [Social Authentication](#social-authentication)  
-3) [Reusing Auth Session](#reusing-auth-session)  
+3) [Re-using Auth Session](#reusing-auth-session)  
 
 **Note**: All methods are promised based.
 
