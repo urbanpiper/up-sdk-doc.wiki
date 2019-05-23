@@ -12,6 +12,9 @@ let c = UP_SDK.checkoutSession(params)
 | `getCart`   | --  | Return the cart object |
 | `setCart`  | < cart object >  | Replace the existing cart obj |  
 
+
+***
+
 ## Add item to cart:  
 ```
 c.addToCart(itemObj, qty)
