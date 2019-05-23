@@ -1,0 +1,27 @@
+## Payment gateway  (Web only)
+SDK can process payment in 2 different ways:    
+1. [Integrated gateways]() ([Razorpay](https://razorpay.com) and [Stripe](https://stripe.com))  
+2. [Redirection based payment gateways]()  
+
+### Integrated gateways  
+If the biz is configured with Razorpay or Stripe PG, sdk will handle the payment flow internally. However, the payment gateway SDK needs to be initialized separately. Following script needs to be in the HTML.  
+
+**1. Razorpay**:   
+`<script src="https://checkout.razorpay.com/v1/checkout.js" async></script>`  
+
+**2. Stripe**:   
+`<script src="https://js.stripe.com/v3/"></script>`
+ 
+To place order with a payment gateway, call `.placeOrder` with `{payment_option: "payment_gateway"}` 
+[Read More](https://github.com/urbanpiper/up-sdk-demo/wiki/Order#3-place-order)
+
+
+### Redirection based payment gateways  
+Steps involved: 
+1) Place a provisional order - Replace `placeOrder` with `placeProvisionalOrder` [Read more](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)    
+For example:  `CheckoutSession.placeProvisionalOrder({payment_option:"payment_gateway"})`  
+_This step will place an order in urbanpiper system with order status (`awaiting_payment`)_  
+
+2) Use the `order_id` and `payment_url` from the response and take the user through the payment process.  
+3) Once the payment is successful, it will redirect the user to `https://urbanpiper.com/pg/?status={status}`.  
+4) If the `status === 3` -> Payment is successful and verified. Redirect the user to order confirmation page or error page based on the status.
