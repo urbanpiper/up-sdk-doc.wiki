@@ -8,7 +8,9 @@ _NOTE_: This will throw an error if the user is not logged in.
 | `setUserInfo`  | POST | `name*`, `email*`, `birthday`, `anniversary`, `gender`  | Update user information |
 | `saveUserAddress`  | POST | `tag*`, `sub_locality*`, `lat*` , `lng*`, `address_1*`, `address_2`, `pin`  | Save address of a user |  
 
-* -  required param
+**Note:**  
+(*) required param  
+All methods return a promise.
 
 
 ### Get user information  
