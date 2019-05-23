@@ -1,12 +1,12 @@
 ## List of methods:  
 _NOTE_: This will throw an error if the user is not logged in.  
 
-| Methods  | Params | Description |
-| ------------- | ------------- | -----------|
-| `getUserInfo`  | --  | Return user information |
-| `setUserInfo`  | `name*`, `email*`, `birthday`, `anniversary`, `gender`  | Update user information |
-| `getOrderHistory`  | --  | Get order history of a user |
-| `saveUserAddress`  | `tag*`, `sub_locality*`, `lat*` , `lng*`, `address_1*`, `address_2`, `pin`  | Save address of a user |  
+| Methods  | Type | Params | Description |
+| ------------- |  ------------- | ------------- | -----------|
+| `getUserInfo`  | GET | --  | Return user information |
+| `getOrderHistory` | GET  | --  | Get order history of a user |
+| `setUserInfo`  | POST | `name*`, `email*`, `birthday`, `anniversary`, `gender`  | Update user information |
+| `saveUserAddress`  | POST | `tag*`, `sub_locality*`, `lat*` , `lng*`, `address_1*`, `address_2`, `pin`  | Save address of a user |  
 
 * -  required param
 
