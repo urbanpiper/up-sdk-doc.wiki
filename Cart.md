@@ -1,4 +1,4 @@
-To use cart methods, `checkoutSession` object is required. 
+To use cart methods, `checkoutSession` is required. 
 ```
 let c = UP_SDK.checkoutSession(params)
 ```
