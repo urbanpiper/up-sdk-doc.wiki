@@ -15,4 +15,3 @@
 - [Payment gateway - web only](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway)  
 - [Flows](https://github.com/urbanpiper/up-sdk-demo/wiki/Flows)  
      - [Ordering flow](https://github.com/urbanpiper/up-sdk-demo/wiki/Ordering-flow)
-     - [Payment flow](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-flow)
