@@ -1,5 +1,5 @@
 ## Payment gateway  (Web only)
-Payment can be processsed in 2 different ways:    
+Types:     
 1. [Integrated gateways](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway#integrated-gateways) ([Razorpay](https://razorpay.com) and [Stripe](https://stripe.com))  
 2. [Redirection based payment gateways](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway#redirection-based-payment-gateways)  
 
