@@ -8,10 +8,10 @@ Types:
 ### Integrated gateways  
 If the business is configured with Razorpay or Stripe PG, sdk will handle the payment flow internally. However, the payment gateway SDK needs to be initialized separately. Following script needs to be added in the HTML.  
 
-**1. Razorpay**:   
+-  **Razorpay**:   
 `<script src="https://checkout.razorpay.com/v1/checkout.js" async></script>`  
 
-**2. Stripe**:   
+-  **Stripe**:   
 `<script src="https://js.stripe.com/v3/"></script>`
  
 To place order with a payment gateway, call `.placeOrder` with `{payment_option: "payment_gateway"}` 
@@ -19,7 +19,7 @@ To place order with a payment gateway, call `.placeOrder` with `{payment_option:
 <br/><br/><br/><br/>
 
 ### Redirection based payment gateways  
-Steps involved: 
+Steps:   
 1) Place a provisional order - Replace `placeOrder` with `placeProvisionalOrder` [Read more](https://github.com/urbanpiper/up-sdk-demo/wiki/Order)    
 i.e.  `CheckoutSession.placeProvisionalOrder({payment_option:"payment_gateway"})`  
   
