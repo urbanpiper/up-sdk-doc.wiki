@@ -1,6 +1,6 @@
 ## Payment gateway  (Web only)
 SDK can process payment in 2 different ways:    
-1. [Integrated gateways]() ([Razorpay](https://razorpay.com) and [Stripe](https://stripe.com))  
+1. [Integrated gateways](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway#integrated-gateways) ([Razorpay](https://razorpay.com) and [Stripe](https://stripe.com))  
 2. [Redirection based payment gateways]()  
 
 ### Integrated gateways  
