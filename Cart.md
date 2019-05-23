@@ -1,4 +1,7 @@
-To use cart methods, `checkoutSession` object is required. Can be created by `let c = UP_SDK.checkoutSession(params)`
+To use cart methods, `checkoutSession` object is required. 
+```
+let c = UP_SDK.checkoutSession(params)
+```
 [Read more about checkout session](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)
 
 ## Add item to cart:  
