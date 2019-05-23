@@ -4,6 +4,14 @@ let c = UP_SDK.checkoutSession(params)
 ```
 [Read more about checkout session](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)
 
+## Available methods:  
+| Methods  | Params | Description |
+| ------------- | ------------- | -----------|
+| `addToCart`   | itemObj, qty  | Add item to the cart |
+| `removeFromCart` | --  | Remove item from the cart |
+| `getCart`   | --  | Return the cart object |
+| `setCart`  | < cart object >  | Replace the existing cart obj |  
+
 ## Add item to cart:  
 `c.addToCart(itemObj, qty)` - this takes `itemObj` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
 `itemObj` has to be a valid item obj.  
@@ -11,7 +19,7 @@ let c = UP_SDK.checkoutSession(params)
 ## Remove item from cart:  
 `c.removeFromCart(id, qty)` - this takes `id` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
 
-## Add compound item to cart:  
+## Add compound item to the cart:  
 **NOTE:** currently SDK supports validation only for option groups. 
 It's recommended to handle the validation explicitly for n-level.  
 
@@ -30,7 +38,8 @@ Adding a compound item to cart involves 2 steps:
 * Add compound item to cart - `c.addToCart(ci.getItemData(), qty)`  
 
 
-## Get cart obj:  
+## Cart obj:  
+### 1. Get cart
 `c.getCart()` - this will return cart object with related informations.  
 i.e.
 ```
@@ -49,5 +58,9 @@ i.e.
     }
 }
 ```
+### 1. Set cart
+To restore a saved checkout session, `.setCart()` can be called with a valid cart object.  
+NOTE: Cart object - (`c.getCart().data`) can be stored in localStorage to re-use it later.
+
 
 ## [NEXT - Process order](https://github.com/urbanpiper/up-sdk-demo/wiki/Order)
