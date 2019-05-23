@@ -72,8 +72,10 @@ Required params:
 
 # Social Authentication  
 ## Dependency:  
-You have to get developer key and initialize FB and Google sdk separately.  
-### Facebook:  
+You have to get developer keys (`google-client-id`, `facbook-app-id`) and initialize FB and Google sdk separately.  
+It only works on web platform.
+
+### [Facebook](https://developers.facebook.com/docs/javascript/quickstart):  
 ```
 (function(d, s, id) {
     var js, fjs = d.getElementsByTagName(s)[0];
@@ -112,7 +114,7 @@ function googleSignInInit(){
     });
 }
 ```
-
+**NOTE** - Do not change the variable name  - `window.auth2`. UP_SDK internally rely on `auth2` global variable.
 Create social login instance for each provider: 
 ```
 const socialLogin = UP_SDK.socialLogin({provider:<"facebook" | "google">})
@@ -131,7 +133,7 @@ Response:
   error_message: "Phone is required to verify"
 }
 ```
-There can be following cases:  
+There can be the following cases:  
   1) Phone no required - When there is no record of the user in UP db.  
   2) Phone no is not verified - When the phone no associated with the account was not verified.  
   3) Failed to proceed - When the access token is spoofed.  
