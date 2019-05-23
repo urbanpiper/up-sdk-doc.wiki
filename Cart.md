@@ -13,11 +13,17 @@ let c = UP_SDK.checkoutSession(params)
 | `setCart`  | < cart object >  | Replace the existing cart obj |  
 
 ## Add item to cart:  
-`c.addToCart(itemObj, qty)` - this takes `itemObj` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
+```
+c.addToCart(itemObj, qty)
+``` 
+this takes `itemObj` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
 `itemObj` has to be a valid item obj.  
 
 ## Remove item from cart:  
-`c.removeFromCart(id, qty)` - this takes `id` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
+```
+c.removeFromCart(id, qty)
+``` 
+this takes `id` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
 
 ## Add compound item to the cart:  
 **NOTE:** currently SDK supports validation only for option groups. 
@@ -40,7 +46,11 @@ Adding a compound item to cart involves 2 steps:
 
 ## Cart obj:  
 ### 1. Get cart
-`c.getCart()` - this will return cart object with related informations.  
+```
+c.getCart()
+``` 
+this will return cart object with related informations.  
+
 i.e.
 ```
 {
@@ -58,8 +68,11 @@ i.e.
     }
 }
 ```
-### 1. Set cart
-To restore a saved checkout session, `.setCart()` can be called with a valid cart object.  
+### 1. Set cart  
+```
+c.setCart(cartObj)
+```
+To restore a saved checkout session, `.setCart(cartObj)` can be called with a valid cart object.  
 NOTE: Cart object - (`c.getCart().data`) can be stored in localStorage to re-use it later.
 
 
