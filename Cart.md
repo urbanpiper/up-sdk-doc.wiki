@@ -12,7 +12,7 @@ let c = UP_SDK.checkoutSession(params)
 | `getCart`   | --  | Return the cart object |
 | `setCart`  | < cart object >  | Replace the existing cart obj |  
 
-
+* These methods are not async.  
 ***
 
 ## Add item to cart:  
