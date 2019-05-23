@@ -29,7 +29,7 @@ c.removeFromCart(id, qty)
 This takes `id` as first argument and `qty` as second argument (opptional). Default value of `qty` is 1;
 
 ## Add compound item to the cart:  
-**NOTE:** Currently SDK supports validation only for option groups. 
+**Note:** Currently SDK supports validation only for option groups. 
 It's recommended to handle the validation explicitly for n-level.  
 
 Items having options and nested options are called compound item.  
