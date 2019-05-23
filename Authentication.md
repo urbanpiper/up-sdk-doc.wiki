@@ -159,7 +159,7 @@ If `success:true`, registration is successful, you can also make subsequent API 
 
 ## Case 2: Phone no is not validated.  
 `error_code: userbiz_phone_not_validated`  
-In this state, user will have to go through "Forgot password flow."  
+In this state, the user will have to go through "Forgot password flow."  
 
 ## Case 3: Access token is spoofed.  
 `error_code: email_check_failed`  
