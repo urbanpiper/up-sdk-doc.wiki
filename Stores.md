@@ -1,8 +1,18 @@
-## List of methods:  
-### Get all the stores of a business.  
+## Stores
+
+### Available methods:  
+| Methods  | Param  | Description |
+| ------------- |  -------------  | -----------|
+| `getStore`  | {lat, lng} |  Return a single avaiable store nearest to the lat/lng |
+| `getAllStores`  | -- |  Return all the stores |
+
+**Note:** All methods are promise based.
+***
+
+### 1. Get all the stores of a business.  
 `.getAllStores()` - Returns all the stores.  
 
-### Get nearest deliverable store with respect to a lat/lng.
+### 2. Get nearest deliverable store with respect to a lat/lng.
 `.getStore(params)` 
 Params:  
 ```
