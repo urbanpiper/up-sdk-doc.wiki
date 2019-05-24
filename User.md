@@ -15,7 +15,9 @@ All methods return a promise.
 
 ### Get user information  
 
-`getUserInfo` - return user informations.  
+```
+.getUserInfo()
+```
 
 Sample response:  
 ```
@@ -37,14 +39,18 @@ Here, `balance` is the amount that the user has in their **Wallet**.
 
 ### Update user information  
 
-`setUserInfo(params)` - this will update the user information.  The following information can be updated:  
+```
+setUserInfo(params)
+``` 
+
+This will update the user information.  The following information can be updated:  
 1) Name
 2) Email
 3) Birthday
 4) Anniversary,
 5) Gender 
 
-Required params:  
+Obj structure:  
 ```
 {
    name: <String>,
@@ -56,4 +62,6 @@ Required params:
 ```
 
 ### Get order history of a user  
-`.getOrderHistory`  
+```
+.getOrderHistory
+```  
