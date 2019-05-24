@@ -13,7 +13,7 @@ Params (opptional):
 ``` 
 To restore a saved checkout session, `c.setCart()` can be called with a valid cart object.  
 
-_NOTE:_ Cart object - (`c.getCart().data`) can be stored in localStorage to re-use it later.  
+**Note:** Cart object - (`c.getCart().data`) can be stored in localStorage to re-use it later.  
 
 ## Set a store in your checkout session:  
 `.setStore(storeObj)` - Read more about [Stores](https://github.com/urbanpiper/up-sdk-demo/wiki/Stores/)  
