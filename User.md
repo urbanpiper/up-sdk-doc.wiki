@@ -1,5 +1,4 @@
 ## List of methods:  
-_NOTE_: This will throw an error if the user is not logged in.  
 
 | Methods  | Params | Description |
 | ------------- |  ------------- | -----------|
@@ -9,8 +8,12 @@ _NOTE_: This will throw an error if the user is not logged in.
 | `saveUserAddress`   | {`tag*`, `sub_locality*`, `lat*` , `lng*`, `address_1*`, `address_2`, `pin`}  | Save address of a user |  
 
 **Note:**  
-(*) required  
-All methods return a promise.
+* (*) required  
+* All methods return a promise.  
+* This will throw an error if the user is not logged in.  
+
+
+***
 
 
 ### Get user information  
