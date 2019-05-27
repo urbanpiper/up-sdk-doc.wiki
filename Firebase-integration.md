@@ -12,6 +12,7 @@ Params:
 ```
 
 This will register your device in UP server to send push notification to devices.  
+**NOTE:** Please call this method (again) on successful login.  
 
 However, displaying push notifications in devices need to be handled separately.  
 **Ref:**  
