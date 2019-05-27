@@ -11,8 +11,8 @@ Params:
 }
 ```
 
-This will register your device in UP server to send push notification to devices.  
-**NOTE:** Please call this method (again) on successful login.  
+This will register your device in UP server to send push notification to devices.  If the user is logged in, the device will be associated with the user in UP system. (It's recommended to call `registerFcmToken` on successful user login.)
+
 
 However, displaying push notifications in devices need to be handled separately.  
 **Ref:**  
