@@ -14,7 +14,12 @@ If the business is configured with Razorpay or Stripe PG, sdk will handle the pa
 -  **Stripe**:   
 `<script src="https://js.stripe.com/v3/"></script>`
  
-To place order with a payment gateway, call `.placeOrder` with `{payment_option: "payment_gateway"}` 
+To place order with a payment gateway, call `.placeOrder` with 
+```
+{
+    payment_option: "payment_gateway"
+}
+``` 
 [Read More](https://github.com/urbanpiper/up-sdk-demo/wiki/Order#3-place-order)  
 <br/><br/><br/><br/>
 
