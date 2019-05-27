@@ -25,8 +25,10 @@ To place order with a payment gateway, call `.placeOrder` with
 
 ### Redirection based payment gateways  
 Steps:   
-1) Place a provisional order - Replace `placeOrder` with `placeProvisionalOrder` [Read more](https://github.com/urbanpiper/up-sdk-demo/wiki/Order)    
-i.e.  `CheckoutSession.placeProvisionalOrder({payment_option:"payment_gateway"})`  
+1) Place a provisional order - Replace `placeOrder` with `placeProvisionalOrder`  
+```
+CheckoutSession.placeProvisionalOrder({payment_option:"payment_gateway"})
+```  
   
 > Step 1 will place an order in urbanpiper system with order status (`awaiting_payment`)  
 
