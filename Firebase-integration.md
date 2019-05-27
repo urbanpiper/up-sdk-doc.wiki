@@ -14,4 +14,6 @@ Params:
 This will register your device in UP server to send push notification to devices.  
 
 However, displaying push notifications in devices need to be handled separately.  
-Ref: https://medium.com/@anum.amin/react-native-integrating-push-notifications-using-fcm-349fff071591
+**Ref:**  
+* React Native -https://medium.com/@anum.amin/react-native-integrating-push-notifications-using-fcm-349fff071591  
+* Web: https://firebase.google.com/docs/cloud-messaging/js/receive
