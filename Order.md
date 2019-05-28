@@ -55,12 +55,12 @@ For guest user the param is:
 ```
 {
      address_1:<address line 1>,
-     address_2:<address line 2 | Opptional>,
+     address_2:<address line 2 | Optional>,
      sub_locality: <sub locality>,
      city: <city>,
-     pin: <pin | Opptional>,
-     lat: <latitude | Opptional>, 
-     lng: <longitude | Opptional>     
+     pin: <pin | Optional>,
+     lat: <latitude | Optional>, 
+     lng: <longitude | Optional>     
 }
 ```
 
