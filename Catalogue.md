@@ -1,7 +1,7 @@
 ### Contents:   
 * [Get categories](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue#get-category)
 * [Get items](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue#get-items)
-* [Get item detail](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue#get-item-detail)
+* [Get item details](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue#get-item-details)
 * [Search item](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue#search-items)
 
 ***
