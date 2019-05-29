@@ -78,9 +78,9 @@ Params:
 }
 ```  
 **Important** :  
-Phone is required in payload if it's a guest checkout.  
-How to use [Payment gateway](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway).
+* If the user is not logged in or the user is not registered, guest checkout can be enabled for the phone no. - (Guest checkout)[https://github.com/urbanpiper/up-sdk-demo/wiki/Guest-checkout] 
+* How to use [Payment gateway](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway).
 
-> On success, ideally `c.destroyCart` should be called.
+
 
 **Note:** All methods belong to checkout session instance.
