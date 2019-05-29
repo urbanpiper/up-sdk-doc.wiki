@@ -92,5 +92,6 @@ Response for all methods is:
 4. [Checkout](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)  
 |------ [Catalogue](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue)  
 |------ [Cart](https://github.com/urbanpiper/up-sdk-demo/wiki/Cart)  
+|------ [Guest checkout](https://github.com/urbanpiper/up-sdk-demo/wiki/Guest-checkout)  
 |------ [Order](https://github.com/urbanpiper/up-sdk-demo/wiki/Order)  
 4. [Payment gateway](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway)  
