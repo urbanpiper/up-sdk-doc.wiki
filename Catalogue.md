@@ -1,3 +1,12 @@
+### Contents:   
+* [Get categories](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue#get-category)
+* [Get items](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue#get-items)
+* [Get item detail](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue#get-item-detail)
+* [Search item](https://github.com/urbanpiper/up-sdk-demo/wiki/Catalogue#search-items)
+
+***
+
+
 Make sure, there is an active checkout session. [Read more](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout/)
 
 ```
@@ -9,7 +18,6 @@ const c = UP_SDK.checkoutSession(params)
 `{cart, store}` can be passed as params in `checkoutSession` to re-initiate old checkout session.  
 
 2. All methods are promise based.
-
 
 ## Get category  
 ```
