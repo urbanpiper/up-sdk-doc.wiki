@@ -78,7 +78,7 @@ Params:
 }
 ```  
 **Important** :  
-* If the user is not logged in or the user is not registered, guest checkout can be enabled for the phone no. - (Guest checkout)[https://github.com/urbanpiper/up-sdk-demo/wiki/Guest-checkout] 
+* If the user is not logged in or the user is not registered, guest checkout can be enabled for the phone no. - [Guest checkout](https://github.com/urbanpiper/up-sdk-demo/wiki/Guest-checkout)  
 * How to use [Payment gateway](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway).
 
 
