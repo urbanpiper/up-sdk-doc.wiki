@@ -172,18 +172,10 @@ If `success:true`, login is successful, you can also make subsequent API calls u
 
 # Reusing auth session   
 
-### Store the auth header:  
-Successful login response structure: 
-```
-{
-    "success": true,
-    "data": {
-         ...user data
-    },
-    "error_message": "",
-    "authHeader": "Basic OTgzMzAxMDQzMF9fNzM1NzQ0Nzc6MTIzNDU2"
-}
-```
+### Get the auth header:  
+`const authHeader = UP_SDK.authManager.userAuth.auth`  
+
+
 Store the `authHeader` and re-use it by calling `authManager.setAuth(authHeader)`  
 ### Set auth header to current session:  
 `UP_SDK.authManager` provides methods to set, delete auth to the existing session.  
