@@ -6,6 +6,7 @@
 | `getOrderHistory`   | --  | Get order history of a user |
 | `setUserInfo`   | {`name*`, `email*`, `birthday`, `anniversary`, `gender`}  | Update user information |
 | `saveUserAddress`   | {`tag*`, `sub_locality*`, `lat*` , `lng*`, `address_1*`, `address_2`, `pin`}  | Save address of a user |  
+| `changePassword`   | {`oldPassword`, `newPassword`}  | Change current password |  
 
 **Note:**  
 * (*) required  
@@ -68,3 +69,15 @@ Obj structure:
 ```
 .getOrderHistory
 ```  
+
+### Change password  
+```
+.changePassword()  
+```
+Params:  
+```
+{
+    oldPassword:<oldPassword>,
+    newPassword:<newPassword>,
+}
+```
