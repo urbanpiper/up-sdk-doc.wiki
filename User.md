@@ -7,6 +7,7 @@
 | `setUserInfo`   | {`name*`, `email*`, `birthday`, `anniversary`, `gender`}  | Update user information |
 | `saveUserAddress`   | {`tag*`, `sub_locality*`, `lat*` , `lng*`, `address_1*`, `address_2`, `pin`}  | Save address of a user |  
 | `changePassword`   | {`oldPassword`, `newPassword`, `confirmPassword`, `phone`}  | Change current password |  
+| `deleteAddress`   | {`id: address_id`}  | Delete address from user profile |  
 
 **Note:**  
 * (*) required  
@@ -82,4 +83,9 @@ Params:
     confirmPassword: <newPassword>,
     phone: <signed in phoneno>
 }
+```
+
+### Delete user address   
+```
+.deleteAddress({id})  
 ```
