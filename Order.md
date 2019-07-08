@@ -72,7 +72,7 @@ Params:
 ```
 {
     phone: <phone no>,
-    payment_option: <cash | wallet | payment_gateway>,
+    payment_option: <cash | prepaid | payment_gateway>,
     delivery_datetime: <timestamp>,
     instructions: <instructions>
 }
