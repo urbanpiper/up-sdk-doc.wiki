@@ -82,5 +82,25 @@ Params:
 * How to use [Payment gateway](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway).
 
 
+**How to handle delivery time:**  
+There are two types of deliverable time:  
+* **Slot based time (i.e. 12:30pm - 3:30pm)**  
+Pass the day in milliseconds in `delivery_datetime`.  
+Set start time in `time_slot_start` end time in `time_slot_end` and  in the format `hh:mm:ss` 
+```
+{
+    phone: <phone no>,
+    payment_option: <cash | prepaid | payment_gateway>,
+    delivery_datetime: <timestamp>,
+    instructions: <instructions>,
+    time_slot_start: "10:00:00",
+    time_slot_end: "12:30:00"
+}
+```
+
+* **Specific time (i.e. 4.30pm)**  
+Pass the time in milliseconds in `delivery_datetime`.  
+
+
 
 **Note:** All methods belong to checkout session instance.
