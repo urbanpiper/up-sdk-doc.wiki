@@ -97,6 +97,7 @@ Set start time in `time_slot_start` end time in `time_slot_end` and  in the form
     time_slot_end: "12:30:00"
 }
 ```
+Time slots are part of store object. [Refer store](https://github.com/urbanpiper/up-sdk-demo/wiki/Stores)  
 
 * **Specific time (i.e. 4.30pm)**  
 Pass the time in milliseconds in `delivery_datetime`.  
