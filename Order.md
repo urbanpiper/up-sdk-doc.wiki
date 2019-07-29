@@ -82,6 +82,9 @@ Params:
 * How to use [Payment gateway](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway).
 
 
+***
+
+
 **How to handle delivery time:**  
 There are two types of deliverable time:  
 * **Slot based time (i.e. 12:30pm - 3:30pm)**  
