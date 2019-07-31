@@ -4,6 +4,7 @@
 | ------------- |  ------------- | -----------|
 | `getUserInfo`  | --  | Return user information |
 | `getOrderHistory`   | --  | Get order history of a user |
+| `getOrderDetail` | id:<order_id> | Get order detail of an order of a user |  
 | `setUserInfo`   | name*, email*, birthday, anniversary, gender}  | Update user information |
 | `saveUserAddress`   | tag*, sub_locality*, lat* , lng*, address_1*, address_2, pin}  | Save address of a user |  
 | `changePassword`   | oldPassword, newPassword, confirmPassword, phone  | Change current password |  
