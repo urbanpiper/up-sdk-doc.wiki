@@ -8,7 +8,7 @@
 ***
 
 ### 1. Get all the stores of a business.  
-`.getAllStores()` - Returns all the stores.  
+`.getAllStores()` - Returns array of all the stores.  
 
 ### 2. Get nearest deliverable store with respect to a lat/lng.
 `.getStore(params)` 
