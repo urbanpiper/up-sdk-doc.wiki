@@ -68,5 +68,6 @@ Example:
 * If `items` is passed, it will return the recommended items associated with those items.
 * If `location_id` is passed, the result will be filtered by the store.
 
+PS: `.getRecommendedItems` response is same as of `.getItems` method.
 
 ## [NEXT - Cart related methods](https://github.com/urbanpiper/up-sdk-demo/wiki/Cart)
