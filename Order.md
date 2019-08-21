@@ -3,7 +3,7 @@ Placing order involves two steps:
 **Note:** You should have an active checkout session. [Read more about checkout session](https://github.com/urbanpiper/up-sdk-demo/wiki/Checkout)
 
 ### Available methods:  
-| Methods  | Async  | Description |
+| Methods  | Returns Promise  | Description |
 | ------------- |  -------------  | -----------|
 | `addCoupon`  | NO |  Add coupon code to your order |
 | `removeCoupon`  | NO |  Remove coupon code to your order |
@@ -34,7 +34,7 @@ However, this values can be overridden by passing the obj in `.makeBill`.
 `c.makeBill` will always have to be called before calling placing order.  
 `c.makeBill` will return the bill which includes all required information that can be shown in UI.  
 
-**Note:** charges, total, taxes should not be calculated client side. Information will be available in the response of `c.makeBill`. Or the last generated bill can be accessed by calling `.getBill`  
+**Note:** charges, total, taxes should not be calculated client-side. Information will be available in the response of `c.makeBill`. Or the last generated bill can be accessed by calling `.getBill`  
 
 ### 2) Set delivery address:  
 ```
@@ -77,6 +77,7 @@ Params:
     instructions: <instructions>
 }
 ```  
+
 **Important** :  
 * If the user is not logged in or the user is not registered, guest checkout can be enabled for the phone no. - [Guest checkout](https://github.com/urbanpiper/up-sdk-demo/wiki/Guest-checkout)  
 * How to use [Payment gateway](https://github.com/urbanpiper/up-sdk-demo/wiki/Payment-gateway).
@@ -105,6 +106,4 @@ Time slots are part of store object. [Refer store](https://github.com/urbanpiper
 * **Specific time (i.e. 4.30pm)**  
 Pass the time in milliseconds in `delivery_datetime`.  
 
-
-
-**Note:** All methods belong to checkout session instance.
+**Note:** `delivery_datetime` is a mandatory field for both specific delivery time or slot based delivery time.
