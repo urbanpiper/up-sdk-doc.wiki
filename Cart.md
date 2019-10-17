@@ -69,8 +69,12 @@ i.e.
         ],
         "total": 250
     }
+    "totalItemsCount": 0
 }
 ```
+
+>> `totalItemsCount` is the sum of all items along with their quantities.
+
 ### 1. Set cart  
 ```
 c.setCart(cartObj)
