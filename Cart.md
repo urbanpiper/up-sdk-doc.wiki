@@ -73,7 +73,7 @@ i.e.
 }
 ```
 
->> `totalItemsCount` is the sum of all items along with their quantities.
+> `totalItemsCount` is the sum of all items along with their quantities.
 
 ### 1. Set cart  
 ```
