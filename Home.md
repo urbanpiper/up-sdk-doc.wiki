@@ -10,11 +10,11 @@ UP_SDK.init({
      "API_KEY": "e0cae0a32f33313f984da864cdee5db520bb144f",
      "USERNAME": "biz_adm_clients_iQUgwWoZeyTK",
      "ENV": "staging",
-     "LANG":"jp"
+     "LANG":"en"
 });
 </script>
 <script>
-.... call methods
+.... call SDK methods
 </script>
 ```
 
@@ -42,6 +42,8 @@ window.UPAsyncInit = ()=>{
         ref.parentNode.insertBefore(js, ref);
 }(document));
 ```
+Note: For production, use script src as `https://sdk.urbanpiper.com`  
+
 ## NPM:  
 Run `npm install upsdk`  
 ```
@@ -57,7 +59,7 @@ export default UP_SDK;
 ```
 
 # Init  
-> Initialize and setup the SDK. All other SDK methods must be called after this one.  
+> Initialize and set up the SDK. All other SDK methods must be called after this one.  
 > `init` is a *synchronous* call and it returns certain persistent information that might be required later.  
 > Any SDK method should be called after init call.
   
