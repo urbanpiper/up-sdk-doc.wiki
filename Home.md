@@ -2,7 +2,7 @@
 ## Basic Setup  
 The UP SDK for JavaScript doesn't have any standalone files that need to be downloaded or installed. Instead, you simply need to include a short piece of regular JavaScript in your HTML.
 
-```
+```javascript
 <script src="https://test-sdk.urbanpiper.com"></script>
 <script>
 UP_SDK.init({
@@ -21,7 +21,7 @@ UP_SDK.init({
 ### Async way:  
 This will asynchronously load the SDK into your pages. The async load means that it does not block loading other elements of your page. You should insert the following snippet of code directly after the opening `body` tag on each page you want to load the SDK.
 
-```
+```javascript
 window.UPAsyncInit = ()=>{
        UP_SDK.init({
            BIZ_ID: <biz id>,
@@ -42,11 +42,11 @@ window.UPAsyncInit = ()=>{
         ref.parentNode.insertBefore(js, ref);
 }(document));
 ```
-Note: For production, use script src as `https://sdk.urbanpiper.com`  
+Note: For production, use script `src` as `https://sdk.urbanpiper.com`  
 
 ## NPM:  
 Run `npm install upsdk`  
-```
+```javascript
 const UP_SDK = require('upsdk');
 UP_SDK.init({
      "BIZ_ID": 76720224,
@@ -64,7 +64,7 @@ export default UP_SDK;
 > Any SDK method should be called after init call.
   
 Required params:  
-```
+```javascript
 {
   "BIZ_ID":  "23425345"
   "API_KEY": "bb30b3e53176f7b249bf0b16652a5afd0dc5f9de",
@@ -77,7 +77,7 @@ You can change the language later on. - [Language](https://github.com/urbanpiper
 
 # Response structure  
 Response for all methods is:    
-```
+```javascript
 {
    success: <true|false>,
    data: {    
