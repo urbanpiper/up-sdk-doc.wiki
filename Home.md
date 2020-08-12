@@ -42,7 +42,8 @@ window.UPAsyncInit = ()=>{
         ref.parentNode.insertBefore(js, ref);
 }(document));
 ```
-Note: For production, use script `src` as `https://sdk.urbanpiper.com`  
+
+👉 **NOTE**: For production, we recommend the usage of NPM (explained below).
 
 ## NPM:  
 Run `npm install upsdk`  
