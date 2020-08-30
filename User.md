@@ -13,6 +13,7 @@
 | `getWalletTransactions`   | --  | get all wallet transactions |  
 | `getNotifications`   | --  | Get all notifications |  
 | `getCoupons`   | --  | Get all coupons |  
+| `reorder`   | id, location_id, lat, lng  | Reorder |  
 
 **Note:**  
 * (*) required  
