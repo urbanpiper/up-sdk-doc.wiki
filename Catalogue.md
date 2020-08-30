@@ -46,6 +46,22 @@ This will return all the items of the category having id `category_id`.
 ``` 
 This will return items detail of the item having id `item_id`.  
 
+
+
+## Get all items 
+```
+.getAllItems()
+``` 
+This will return all items.  
+
+
+## Get item options
+```
+.getItemOptions({item_id})
+``` 
+This will return all options and option groups of the item having id `item_id`.  
+
+
 ## Search items  
 ```
 .searchItems({keyword})
