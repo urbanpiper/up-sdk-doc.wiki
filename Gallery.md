@@ -12,3 +12,4 @@ Available types:
 3. `web_bg_img` -> Images tagged for background image of the website landing page.
 4. `app_bg_img` -> Images tagged for background image of the mobile-website landing page.
 5. `web_popup` -> Images tagged for Popups.
+6. `app_banner` -> Images tagged for banner in the app.
