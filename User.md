@@ -12,6 +12,7 @@
 | `getWalletTransactions`   | --  | get all wallet transactions |  
 | `getWalletTransactions`   | --  | get all wallet transactions |  
 | `getNotifications`   | --  | Get all notifications |  
+| `getCoupons`   | --  | Get all coupons |  
 
 **Note:**  
 * (*) required  
