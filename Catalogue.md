@@ -62,6 +62,14 @@ This will return all items.
 This will return all options and option groups of the item having id `item_id`.  
 
 
+
+## Get Deliverable Address
+```
+.getDeliverableAddress()
+``` 
+This will return all the deliverable addresses for the selected store.  
+
+
 ## Search items  
 ```
 .searchItems({keyword})
