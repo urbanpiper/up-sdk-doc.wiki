@@ -9,6 +9,8 @@
 | `saveUserAddress`   | tag*, sub_locality*, lat* , lng*, address_1*, address_2, pin}  | Save address of a user |  
 | `changePassword`   | oldPassword, newPassword, confirmPassword, phone  | Change current password |  
 | `deleteAddress`   | id  | Delete address from user profile |  
+| `getWalletTransactions`   | --  | get all wallet transactions |  
+| `verifyWalletTransaction`   | id, txn_id, pid  | Verify wallet transaction |  
 
 **Note:**  
 * (*) required  
