@@ -86,4 +86,10 @@ Example:
 
 PS: `.getRecommendedItems` response is same as of `.getItems` method.
 
+## Submit Rating 
+```
+.submitRating({name, rating, order_id})
+``` 
+
+
 ## [NEXT - Cart related methods](https://github.com/urbanpiper/up-sdk-demo/wiki/Cart)
