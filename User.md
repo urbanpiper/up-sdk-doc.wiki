@@ -10,7 +10,8 @@
 | `changePassword`   | oldPassword, newPassword, confirmPassword, phone  | Change current password |  
 | `deleteAddress`   | id  | Delete address from user profile |  
 | `getWalletTransactions`   | --  | get all wallet transactions |  
-| `verifyWalletTransaction`   | id, txn_id, pid  | Verify wallet transaction |  
+| `getWalletTransactions`   | --  | get all wallet transactions |  
+| `getNotifications`   | --  | Get all notifications |  
 
 **Note:**  
 * (*) required  
