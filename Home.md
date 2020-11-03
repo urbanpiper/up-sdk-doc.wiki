@@ -3,7 +3,7 @@
 The UP SDK for JavaScript doesn't have any standalone files that need to be downloaded or installed. Instead, you simply need to include a short piece of regular JavaScript in your HTML.
 
 ```javascript
-<script src="https://cdn.jsdelivr.net/npm/upsdk@4.80.0/index.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/upsdk@4.80.0"></script>
 <script>
 UP_SDK.init({
      "BIZ_ID": 73090796,
